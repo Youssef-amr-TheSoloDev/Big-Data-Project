@@ -8,17 +8,21 @@
 
 ## 1. Project Title & Description
 
-**Title:** [Insert Project Title Here]
+**Title:** Financial Fraud Detection in Credit Card Transactions
 
-**Description:** End-to-end big data analytics pipeline using Apache Hadoop and Apache Spark. Ingests a dataset (≥ 500,000 records or ≥ 200 MB) into HDFS, preprocesses with PySpark, profiles with Spark SQL, runs Hadoop MapReduce (Python Streaming), builds advanced analytics (MLlib or Structured Streaming), and compiles a 10–14 page PDF report. All work is reproducible with preserved Jupyter outputs, terminal logs, `requirements.txt`, and clean `spark.stop()` calls.
+**Description:** End-to-end big data analytics pipeline using Apache Hadoop and Apache Spark for financial fraud detection in credit card transactions. Ingests the Credit Card Transactions Dataset (≥ 500,000 records or ≥ 200 MB) into HDFS, preprocesses with PySpark, profiles with Spark SQL, runs Hadoop MapReduce (Python Streaming), builds advanced analytics (MLlib or Structured Streaming) to detect fraudulent transactions, and compiles a 10–14 page PDF report. All work is reproducible with preserved Jupyter outputs, terminal logs, `requirements.txt`, and clean `spark.stop()` calls.
 
 ---
 
 ## 2. Real-World Problem
 
-**[Insert Problem Here]**
+**Financial Fraud Detection in Transactions**
 
-> Example: "Predicting urban traffic congestion using historical sensor data to reduce commute times."
+> Detect fraudulent credit card transactions by examining patterns in transaction amounts, locations (latitude/longitude), merchant categories, and cardholder profiles. The Credit Card Transactions Dataset provides detailed transaction records with an `is_fraud` label, enabling supervised fraud detection, anomaly detection, customer segmentation, transaction classification, geospatial analysis, predictive modeling, and behavioral analysis.
+
+**Dataset:** Credit Card Transactions Dataset (Kaggle) — 1,296,675 records, ~337.74 MB, 24 columns, stored in `data/raw/credit_card_transactions.csv`. Full metadata in `docs/DATASET_METADATA.md`.
+
+**Source:** https://www.kaggle.com/datasets/priyamchoksi/credit-card-transactions-dataset
 
 ---
 
@@ -154,7 +158,8 @@ big-data-project/
 │   └── config/              # Configuration files
 ├── docs/
 │   ├── report/              # Final 10–14 page PDF report
-│   └── diagrams/            # Architecture and pipeline diagrams
+│   ├── diagrams/            # Architecture and pipeline diagrams
+│   └── DATASET_METADATA.md  # Dataset source, schema, and metadata (Issue #1)
 ├── logs/
 │   ├── terminal/            # Captured terminal execution logs
 │   └── spark/               # Spark application logs
