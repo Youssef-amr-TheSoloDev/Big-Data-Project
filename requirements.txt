@@ -1,0 +1,22 @@
+# Core
+numpy==1.24.4
+pandas==2.0.3
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Visualization
+matplotlib==3.7.2
+seaborn==0.12.2
+plotly==5.15.0
+
+# Jupyter
+jupyter==1.0.0
+notebook==6.5.4
+ipykernel==6.22.0
+
+# Environment / OS detection
+py4j==0.18.2
+findspark==3.0.0
+
+# Typing / linting (optional)
+typing-extensions==4.7.1
