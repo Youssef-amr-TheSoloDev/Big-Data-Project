@@ -1,0 +1,7 @@
+HDFS Directory Structure
+Date: Thu Dec 10 19:28:48 EET 2026
+
+drwxr-xr-x   - fady_naaim supergroup          0 2026-12-10 18:58 /user/fady_naaim/bigdata-project/output
+drwxr-xr-x   - fady_naaim supergroup          0 2026-12-10 18:58 /user/fady_naaim/bigdata-project/processed
+drwxr-xr-x   - fady_naaim supergroup          0 2026-12-10 19:12 /user/fady_naaim/bigdata-project/raw
+-rw-r--r--   1 fady_naaim supergroup    337.7 M 2026-12-10 19:12 /user/fady_naaim/bigdata-project/raw/credit_card_transactions.csv
