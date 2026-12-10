@@ -117,6 +117,15 @@ hdfs dfs -get /user/<username>/bigdata-project/output/result data/processed/
 
 ---
 
+## 6.5. Contributors
+
+| # | Contributor | GitHub Handle | Contribution |
+|---|-------------|---------------|--------------|
+| 1 | Youssef Amr | [@Youssef-amr-TheSoloDev](https://github.com/Youssef-amr-TheSoloDev) | Project setup, README, dataset acquisition & metadata (Issue #1), PR review & merge |
+| 2 | Fady Naaim | [@Fadynaaim15](https://github.com/Fadynaaim15) | Five Vs analysis + HDFS infrastructure (Issue #2), PR #11 |
+
+
+
 ## 7. Submission Constraints & Deliverables
 
 1. Dataset: ≥ 500,000 records OR ≥ 200 MB.
