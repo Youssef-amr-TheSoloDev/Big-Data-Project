@@ -1,0 +1,23 @@
+======================================
+HDFS DATASET INGESTION VERIFICATION
+Date: Thu Dec 10 19:28:37 EET 2026
+======================================
+
+===== LOCAL DATASET =====
+-rwxr-xr-x 1 fady_naaim fady_naaim 338M Dec 10 19:12 /home/fady_naaim/datasets/credit_card_transactions.csv
+Local file size: 354147665 bytes
+
+===== HDFS DIRECTORY LISTING =====
+Found 1 items
+-rw-r--r--   1 fady_naaim supergroup    337.7 M 2026-12-10 19:12 /user/fady_naaim/bigdata-project/raw/credit_card_transactions.csv
+
+===== HDFS DATASET SIZE =====
+337.7 M  337.7 M  /user/fady_naaim/bigdata-project/raw/credit_card_transactions.csv
+
+===== FILE EXISTENCE TEST =====
+DATASET UPLOAD VERIFIED
+
+===== SIZE COMPARISON =====
+Local size: 354147665 bytes
+HDFS size:  354147665 bytes
+SIZE VERIFICATION PASSED
