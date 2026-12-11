@@ -15,8 +15,10 @@ notebook==6.5.4
 ipykernel==6.22.0
 
 # Environment / OS detection
-py4j==0.18.2
 findspark==3.0.0
+
+# Distributed processing
+pyspark==3.5.3
 
 # Typing / linting (optional)
 typing-extensions==4.7.1

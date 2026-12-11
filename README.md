@@ -94,7 +94,7 @@ hadoop jar $HADOOP_HOME/share/hadoop/tools/lib/hadoop-streaming-*.jar \
 hdfs dfs -get /user/<username>/bigdata-project/output/result data/processed/
 ```
 
-**Step 4 — PySpark notebooks:** Open notebooks in `notebooks/pyspark/`, run all cells, ensure each ends with `spark.stop()`, save with outputs preserved.
+**Step 4 — PySpark notebooks:** Open notebooks in `notebooks/pyspark/`, run all cells, ensure each ends with `spark.stop()`, and save with outputs preserved. For Issue #3, run `notebooks/pyspark/01_data_cleaning_preprocessing.ipynb`; it reads `data/raw/credit_card_transactions.csv` when present, otherwise uses `HDFS_RAW_DATA_PATH` (default `/user/fady_naaim/bigdata-project/raw/credit_card_transactions.csv` on the configured HDFS). Set `RAW_DATA_PATH`, `SPARK_MASTER`, or `OUTPUT_PATH` to override those defaults. The cleaned Parquet output is written to `data/processed/credit_card_transactions_cleaned.parquet`, and the Spark run log is written to `logs/spark/issue_03_data_cleaning.log`.
 
 **Step 5 — Logs:** Save terminal and Spark execution logs to `logs/terminal/` and `logs/spark/`.
 
