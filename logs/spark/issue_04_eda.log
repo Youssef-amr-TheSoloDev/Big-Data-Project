@@ -1,0 +1,13 @@
+2026-12-11 21:07:26,648 INFO Spark session started; cleaned_data=/var/home/alipc/Downloads/Big-Data-Project/data/processed/credit_card_transactions_cleaned.parquet
+2026-12-11 21:07:29,321 INFO Registered transactions_cleaned; rows=1296675 columns=24
+2026-12-11 21:07:30,530 INFO Q1 completed: fraud distribution by category
+2026-12-11 21:07:31,145 INFO Q2 completed: hourly volume and fraud rate
+2026-12-11 21:07:32,793 INFO Q3 completed: transaction amount by fraud label
+2026-12-11 21:07:33,147 INFO Q4 completed: state fraud rates (minimum 1,000 transactions)
+2026-12-11 21:07:33,486 INFO Q5 completed: top merchant fraud rates (minimum 500 transactions)
+2026-12-11 21:07:41,469 INFO Numeric statistics completed for columns=['Unnamed: 0', 'amt', 'lat', 'long', 'city_pop', 'unix_time', 'merch_lat', 'merch_long', 'is_fraud']
+2026-12-11 21:07:45,641 INFO Categorical profiles completed for columns=['merchant', 'category', 'first', 'last', 'gender', 'street', 'city', 'state', 'zip', 'job', 'merch_zipcode']
+2026-12-11 21:07:47,478 INFO Statistical summary written to /var/home/alipc/Downloads/Big-Data-Project/docs/EDA_STATISTICAL_SUMMARY.md
+2026-12-11 21:07:47,903 INFO Spark session stopped
+Execution environment: Spark 4.3.0 from the spark-env toolbox, local[4], OpenJDK 25, Python 3.15.2.
+Raw CSV source: public Git LFS mirror of the Kaggle dataset; file size 354147665 bytes; SHA-256 1a100d7d1e5e77442a5ce632293657c099d70ea0991797e92b55eb987da59f9f.
