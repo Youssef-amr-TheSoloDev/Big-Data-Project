@@ -74,6 +74,24 @@ pyspark --version
 
 ---
 
+## Running notebooks with the existing `spark-env` toolbox
+
+On this Fedora workstation, `spark-env` already contains Spark. This avoids building PySpark’s large wheel in the regular Python environment. One-time setup (the project notebook environment is kept under `~/.cache`):
+
+```bash
+flatpak-spawn --host toolbox run -c spark-env python3 -m venv ~/.cache/spark-notebook-venv
+flatpak-spawn --host toolbox run -c spark-env ~/.cache/spark-notebook-venv/bin/pip install notebook ipykernel
+flatpak-spawn --host cp -aL /usr/lib/jvm/java-25-openjdk ~/.cache/spark-java-runtime
+```
+
+Then launch Jupyter from the project root:
+
+```bash
+./scripts/run_spark_env_notebook.sh
+```
+
+Open the local URL printed by Jupyter, open `notebooks/pyspark/02_eda_statistical_profiling.ipynb`, and select the `Python 3 (ipykernel)` kernel if prompted. The launcher supplies Spark’s bundled PySpark libraries and Java to that kernel. Stop Jupyter with Ctrl+C when finished.
+
 ## 5. How to Run the Pipeline
 
 **Step 1 — Stage data:** Place dataset (≥ 500k records / 200 MB) in `data/raw/`.
