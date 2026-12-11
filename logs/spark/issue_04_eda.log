@@ -1,12 +1,11 @@
-2026-12-11 22:18:33,058 INFO Spark session started; cleaned_data=/var/home/alipc/Downloads/Big-Data-Project/data/processed/credit_card_transactions_cleaned.parquet
-2026-12-11 22:18:35,847 INFO Registered transactions_cleaned; rows=1296675 columns=24
-2026-12-11 22:18:37,140 INFO Q1 completed: fraud distribution by category
-2026-12-11 22:18:37,904 INFO Q2 completed: hourly volume and fraud rate
-2026-12-11 22:18:39,785 INFO Q3 completed: transaction amount by fraud label
-2026-12-11 22:18:40,113 INFO Q4 completed: state fraud rates (minimum 1,000 transactions)
-2026-12-11 22:18:40,401 INFO Q5 completed: top merchant fraud rates (minimum 500 transactions)
-2026-12-11 22:18:48,826 INFO Numeric statistics completed for columns=['Unnamed: 0', 'amt', 'lat', 'long', 'city_pop', 'unix_time', 'merch_lat', 'merch_long', 'is_fraud']
-2026-12-11 22:18:53,316 INFO Categorical profiles completed for columns=['merchant', 'category', 'first', 'last', 'gender', 'street', 'city', 'state', 'zip', 'job', 'merch_zipcode']
-2026-12-11 22:18:55,237 INFO Statistical summary written to /var/home/alipc/Downloads/Big-Data-Project/docs/EDA_STATISTICAL_SUMMARY.md
-2026-12-11 22:18:55,616 INFO Spark session stopped
-Execution environment: Spark 4.3.0 from spark-env toolbox, local[4], OpenJDK 25, Python 3.15.2.
+2026-12-11 22:43:11,306 INFO Spark session started; cleaned_data=/var/home/alipc/Downloads/Big-Data-Project/data/processed/credit_card_transactions_cleaned.parquet
+2026-12-11 22:43:15,103 INFO Registered transactions_cleaned; rows=1296675 columns=24
+2026-12-11 22:43:16,914 INFO Q1 completed: fraud distribution by category
+2026-12-11 22:43:17,881 INFO Q2 completed: hourly volume and fraud rate
+2026-12-11 22:43:19,879 INFO Q3 completed: transaction amount by fraud label
+2026-12-11 22:43:20,336 INFO Q4 completed: state fraud rates (minimum 1,000 transactions)
+2026-12-11 22:43:20,796 INFO Q5 completed: top merchant fraud rates (minimum 500 transactions)
+2026-12-11 22:43:30,683 INFO Numeric statistics completed for columns=['Unnamed: 0', 'amt', 'lat', 'long', 'city_pop', 'unix_time', 'merch_lat', 'merch_long', 'is_fraud']
+2026-12-11 22:43:37,268 INFO Categorical profiles completed for columns=['merchant', 'category', 'first', 'last', 'gender', 'street', 'city', 'state', 'zip', 'job', 'merch_zipcode']
+2026-12-11 22:43:39,901 INFO Statistical summary written to /var/home/alipc/Downloads/Big-Data-Project/docs/EDA_STATISTICAL_SUMMARY.md
+2026-12-11 22:43:40,653 INFO Spark session stopped
