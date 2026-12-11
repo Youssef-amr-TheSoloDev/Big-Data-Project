@@ -23,6 +23,7 @@ data/processed/*.csv
 logs/*.log
 logs/**/*.log
 !logs/spark/issue_03_data_cleaning.log
+!logs/spark/issue_04_eda.log
 
 # OS
 .DS_Store

@@ -74,6 +74,24 @@ pyspark --version
 
 ---
 
+## Running notebooks with the existing `spark-env` toolbox
+
+On this Fedora workstation, `spark-env` already contains Spark. This avoids building PySpark’s large wheel in the regular Python environment. One-time setup (the project notebook environment is kept under `~/.cache`):
+
+```bash
+flatpak-spawn --host toolbox run -c spark-env python3 -m venv ~/.cache/spark-notebook-venv
+flatpak-spawn --host toolbox run -c spark-env ~/.cache/spark-notebook-venv/bin/pip install notebook ipykernel
+flatpak-spawn --host cp -aL /usr/lib/jvm/java-25-openjdk ~/.cache/spark-java-runtime
+```
+
+Then launch Jupyter from the project root:
+
+```bash
+./scripts/run_spark_env_notebook.sh
+```
+
+Open the local URL printed by Jupyter, open `notebooks/pyspark/02_eda_statistical_profiling.ipynb`, and select the `Python 3 (ipykernel)` kernel if prompted. The launcher supplies Spark’s bundled PySpark libraries and Java to that kernel. Stop Jupyter with Ctrl+C when finished.
+
 ## 5. How to Run the Pipeline
 
 **Step 1 — Stage data:** Place dataset (≥ 500k records / 200 MB) in `data/raw/`.
@@ -94,7 +112,7 @@ hadoop jar $HADOOP_HOME/share/hadoop/tools/lib/hadoop-streaming-*.jar \
 hdfs dfs -get /user/<username>/bigdata-project/output/result data/processed/
 ```
 
-**Step 4 — PySpark notebooks:** Open notebooks in `notebooks/pyspark/`, run all cells, ensure each ends with `spark.stop()`, and save with outputs preserved. For Issue #3, run `notebooks/pyspark/01_data_cleaning_preprocessing.ipynb`; it reads `data/raw/credit_card_transactions.csv` when present, otherwise uses `HDFS_RAW_DATA_PATH` (default `/user/fady_naaim/bigdata-project/raw/credit_card_transactions.csv` on the configured HDFS). Set `RAW_DATA_PATH`, `SPARK_MASTER`, or `OUTPUT_PATH` to override those defaults. The cleaned Parquet output is written to `data/processed/credit_card_transactions_cleaned.parquet`, and the Spark run log is written to `logs/spark/issue_03_data_cleaning.log`.
+**Step 4 — PySpark notebooks:** Open notebooks in `notebooks/pyspark/`, run all cells, ensure each ends with `spark.stop()`, and save with outputs preserved. For Issue #3, run `notebooks/pyspark/01_data_cleaning_preprocessing.ipynb`; it reads `data/raw/credit_card_transactions.csv` when present, otherwise uses `HDFS_RAW_DATA_PATH` (default `/user/fady_naaim/bigdata-project/raw/credit_card_transactions.csv` on the configured HDFS). Set `RAW_DATA_PATH`, `SPARK_MASTER`, or `OUTPUT_PATH` to override those defaults. The cleaned Parquet output is written to `data/processed/credit_card_transactions_cleaned.parquet`, and the Spark run log is written to `logs/spark/issue_03_data_cleaning.log`. After cleaning, run `notebooks/pyspark/02_eda_statistical_profiling.ipynb`; it profiles the cleaned Parquet data with five Spark SQL questions, numeric descriptive statistics, and categorical frequency tables. It writes the statistical summary to `docs/EDA_STATISTICAL_SUMMARY.md` and the execution log to `logs/spark/issue_04_eda.log`. Set `CLEANED_DATA_PATH` or `SPARK_MASTER` to override its defaults.
 
 **Step 5 — Logs:** Save terminal and Spark execution logs to `logs/terminal/` and `logs/spark/`.
 
