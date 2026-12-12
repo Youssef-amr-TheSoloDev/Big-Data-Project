@@ -1,0 +1,10 @@
+2026-12-12 20:09:56,845 INFO Rows analysed: 1296675
+2026-12-12 20:09:57,353 INFO Saved figure 01_class_distribution.png
+2026-12-12 20:09:57,913 INFO Saved figure 02_fraud_by_category.png
+2026-12-12 20:09:58,075 INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 20:09:58,077 INFO Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-12 20:09:58,903 INFO Saved figure 03_fraud_by_hour.png
+2026-12-12 20:10:00,369 INFO Saved figure 04_amount_distribution.png
+2026-12-12 20:10:01,255 INFO Saved figure 05_fraud_by_age.png
+2026-12-12 20:10:01,418 INFO Wrote docs/INSIGHTS.md
+2026-12-12 20:10:01,960 INFO Spark session stopped
