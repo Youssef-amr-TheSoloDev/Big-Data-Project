@@ -84,15 +84,28 @@ hdfs dfs -mkdir -p /user/<username>/bigdata-project/raw
 hdfs dfs -put data/raw/<file.csv> /user/<username>/bigdata-project/raw/
 ```
 
+Alternatively, `hadoop/scripts/run_streaming_job.sh` uploads
+`data/raw/credit_card_transactions.csv` to HDFS automatically if it is not there.
+
 **Step 3 — Hadoop MapReduce (Python Streaming):**
 ```bash
-hadoop jar $HADOOP_HOME/share/hadoop/tools/lib/hadoop-streaming-*.jar \
-  -files hadoop/mapper/mapper.py,hadoop/reducer/reducer.py,hadoop/combiner/combiner.py \
-  -mapper "python mapper.py" -combiner "python combiner.py" -reducer "python reducer.py" \
-  -input /user/<username>/bigdata-project/raw/<file.csv> \
-  -output /user/<username>/bigdata-project/output/result
-hdfs dfs -get /user/<username>/bigdata-project/output/result data/processed/
+source config/hadoop_env.sh
+bash hadoop/scripts/start_local_hadoop.sh
+bash hadoop/scripts/run_streaming_job.sh
 ```
+
+The `start_local_hadoop.sh` script starts a project-local, single-machine
+HDFS/YARN setup and formats its new NameNode directory only if it has not been
+initialized before. Use `bash hadoop/scripts/stop_local_hadoop.sh` when finished.
+
+The streaming scripts need Python 3. If `python3` is not on `PATH`, point
+`PYTHON_BIN` at a Python 3 interpreter before running the job.
+
+The MapReduce job reports transaction and fraud counts and amount totals for
+each category and for the whole dataset. It saves the retrieved TSV under
+`data/processed/` and captures the terminal output in
+`logs/terminal/hadoop_streaming_job.txt`. See `docs/ISSUE_06_HADOOP_MAPREDUCE.md`
+for the output schema and path overrides.
 
 **Step 4 — PySpark notebooks:** Open notebooks in `notebooks/pyspark/`, run all cells, ensure each ends with `spark.stop()`, and save with outputs preserved. For Issue #3, run `notebooks/pyspark/01_data_cleaning_preprocessing.ipynb`; it reads `data/raw/credit_card_transactions.csv` when present, otherwise uses `HDFS_RAW_DATA_PATH` (default `/user/fady_naaim/bigdata-project/raw/credit_card_transactions.csv` on the configured HDFS). Set `RAW_DATA_PATH`, `SPARK_MASTER`, or `OUTPUT_PATH` to override those defaults. The cleaned Parquet output is written to `data/processed/credit_card_transactions_cleaned.parquet`, and the Spark run log is written to `logs/spark/issue_03_data_cleaning.log`.
 

@@ -1,0 +1,104 @@
+
+[2026-12-12T02:50:44+02:00] Starting Hadoop Streaming job
+Using python: /home/abdallah/miniforge3/envs/Study/bin/python3 (Python 3.13.15)
+HDFS input already exists; using /user/abdallah/bigdata-project/raw/credit_card_transactions.csv
+packageJobJar: [/tmp/hadoop-unjar10938865818155937122/] [] /tmp/streamjob3191448625601294865.jar tmpDir=null
+2026-12-12 02:50:52,134 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at localhost/127.0.0.1:8032
+2026-12-12 02:50:52,299 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at localhost/127.0.0.1:8032
+2026-12-12 02:50:52,531 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/abdallah/.staging/job_1797036511727_0002
+2026-12-12 02:50:53,379 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-12 02:50:54,266 INFO mapreduce.JobSubmitter: number of splits:3
+2026-12-12 02:50:54,465 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797036511727_0002
+2026-12-12 02:50:54,465 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-12 02:50:54,654 INFO conf.Configuration: resource-types.xml not found
+2026-12-12 02:50:54,654 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-12 02:50:54,717 INFO impl.YarnClientImpl: Submitted application application_1797036511727_0002
+2026-12-12 02:50:54,747 INFO mapreduce.Job: The url to track the job: http://omarchy:8088/proxy/application_1797036511727_0002/
+2026-12-12 02:50:54,748 INFO mapreduce.Job: Running job: job_1797036511727_0002
+2026-12-12 02:51:00,858 INFO mapreduce.Job: Job job_1797036511727_0002 running in uber mode : false
+2026-12-12 02:51:00,860 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-12 02:51:09,974 INFO mapreduce.Job:  map 33% reduce 0%
+2026-12-12 02:51:11,984 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-12 02:51:14,999 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-12 02:51:16,013 INFO mapreduce.Job: Job job_1797036511727_0002 completed successfully
+2026-12-12 02:51:16,101 INFO mapreduce.Job: Counters: 55
+	File System Counters
+		FILE: Number of bytes read=2282
+		FILE: Number of bytes written=1259749
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=354156265
+		HDFS: Number of bytes written=858
+		HDFS: Number of read operations=14
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=4
+		Launched reduce tasks=1
+		Data-local map tasks=4
+		Total time spent by all maps in occupied slots (ms)=23615
+		Total time spent by all reduces in occupied slots (ms)=2448
+		Total time spent by all map tasks (ms)=23615
+		Total time spent by all reduce tasks (ms)=2448
+		Total vcore-milliseconds taken by all map tasks=23615
+		Total vcore-milliseconds taken by all reduce tasks=2448
+		Total megabyte-milliseconds taken by all map tasks=24181760
+		Total megabyte-milliseconds taken by all reduce tasks=2506752
+	Map-Reduce Framework
+		Map input records=1296676
+		Map output records=2593350
+		Map output bytes=62469579
+		Map output materialized bytes=2294
+		Input split bytes=408
+		Combine input records=2593350
+		Combine output records=45
+		Reduce input groups=15
+		Reduce shuffle bytes=2294
+		Reduce input records=45
+		Reduce output records=15
+		Spilled Records=90
+		Shuffled Maps =3
+		Failed Shuffles=0
+		Merged Map outputs=3
+		GC time elapsed (ms)=79
+		CPU time spent (ms)=11300
+		Physical memory (bytes) snapshot=1290907648
+		Virtual memory (bytes) snapshot=10963722240
+		Total committed heap usage (bytes)=1031798784
+		Peak Map Physical memory (bytes)=355991552
+		Peak Map Virtual memory (bytes)=2742681600
+		Peak Reduce Physical memory (bytes)=248324096
+		Peak Reduce Virtual memory (bytes)=2744766464
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=354155857
+	File Output Format Counters 
+		Bytes Written=858
+2026-12-12 02:51:16,101 INFO streaming.StreamJob: Output directory: /user/abdallah/bigdata-project/output/fraud_category_summary
+MapReduce output: /user/abdallah/bigdata-project/output/fraud_category_summary
+Local output: /run/host/Second-Drive/Second-Drive/Important/college/Semester 7/Big Data Analytics/Big-Data-Project/data/processed/fraud_category_summary.tsv
+ALL	1296675	7506	0.5789	91222428.90	3988088.61
+CATEGORY:entertainment	94014	233	0.2478	6036678.56	117323.79
+CATEGORY:food_dining	91461	151	0.1651	4672459.44	18131.62
+CATEGORY:gas_transport	131659	618	0.4694	8351732.29	7594.11
+CATEGORY:grocery_net	45452	134	0.2948	2439412.68	1629.82
+CATEGORY:grocery_pos	123638	1743	1.4098	14460822.38	543797.90
+CATEGORY:health_fitness	85879	133	0.1549	4653108.02	2693.04
+CATEGORY:home	123115	198	0.1608	7173928.11	50971.66
+CATEGORY:kids_pets	113035	239	0.2114	6503680.16	4331.08
+CATEGORY:misc_net	63287	915	1.4458	5117709.26	729266.76
+CATEGORY:misc_pos	79655	250	0.3139	5009582.50	54571.02
+CATEGORY:personal_care	90758	220	0.2424	4353450.53	5757.52
+CATEGORY:shopping_net	97543	1713	1.7561	8625149.68	1711723.71
+CATEGORY:shopping_pos	116672	843	0.7225	9307993.61	739245.09
+CATEGORY:travel	40507	116	0.2864	4516721.68	1051.49
+Execution log: /run/host/Second-Drive/Second-Drive/Important/college/Semester 7/Big Data Analytics/Big-Data-Project/logs/terminal/hadoop_streaming_job.txt
