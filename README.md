@@ -10,7 +10,7 @@
 
 **Deadline:** Monday, 14th of December 2026 at 11:59 PM  
 **Team Size:** 7–10 students  
-**Tech Stack:** Python, PySpark (DataFrames, RDDs, SQL, MLlib, Structured Streaming), Hadoop (HDFS, Hadoop Streaming with Python)
+**Tech Stack:** Python, PySpark (DataFrames, RDDs, SQL, MLlib), Hadoop (HDFS, Hadoop Streaming)
 
 ---
 
@@ -158,18 +158,21 @@ for the output schema and path overrides.
 
 ## 6. Team & Contributors
 
-The Big Data Analytics Project Team is a group of 7–10 students collaborating on the end-to-end fraud detection pipeline. Current active contributors:
+The Big Data Analytics Project Team is a group of students collaborating on the end-to-end fraud detection pipeline. Every member below contributed via a merged pull request and a closed GitHub issue.
 
-| # | Contributor | GitHub Handle | Role | Contribution |
-|---|-------------|---------------|------|--------------|
-| 1 | Youssef Amr | [@Youssef-amr-TheSoloDev](https://github.com/Youssef-amr-TheSoloDev) | Project Manager / DevOps / Technical Writer | Project setup, README, dataset acquisition & metadata (Issue #1), PR review & merge |
-| 2 | Fady Naaim | [@Fadynaaim15](https://github.com/Fadynaaim15) | Data Engineer | Five Vs analysis + HDFS infrastructure (Issue #2), PR #11 |
-| 3 | Abdulluh11235 | [@Abdulluh11235](https://github.com/Abdulluh11235) | PySpark Developer | Data cleaning & preprocessing (Issue #3), PR #12 |
-| 4 | ZeeeeCS | [@ZeeeeCS](https://github.com/ZeeeeCS) | Data Analyst | EDA & statistical profiling (Issue #4), PR #13 |
-| 5 | fadymelad-12 | [@fadymelad-12](https://github.com/fadymelad-12) | ML Engineer / Visualization | Data visualization & insights (Issue #5), PR #15 |
-| 6 | Abdallah-M-Rashad | [@Abdallah-M-Rashad](https://github.com/Abdallah-M-Rashad) | Hadoop Developer | Hadoop Streaming MapReduce job (Issue #6), PR #14 |
+| # | GitHub Handle | Role | Contribution |
+|---|---------------|------|--------------|
+| 1 | [@Youssef-amr-TheSoloDev](https://github.com/Youssef-amr-TheSoloDev) | Project Manager / DevOps / Technical Writer | Project setup, README, dataset acquisition & metadata (Issue #1), PR review & merge |
+| 2 | [@Fadynaaim15](https://github.com/Fadynaaim15) | Data Engineer | Five Vs analysis + HDFS infrastructure (Issue #2), PR #11 |
+| 3 | [@Abdulluh11235](https://github.com/Abdulluh11235) | PySpark Developer | Data cleaning & preprocessing (Issue #3), PR #12 |
+| 4 | [@ZeeeeCS](https://github.com/ZeeeeCS) | Data Analyst | EDA & statistical profiling (Issue #4), PR #13 |
+| 5 | [@Abdallah-M-Rashad](https://github.com/Abdallah-M-Rashad) | Hadoop Developer | Hadoop Streaming MapReduce job (Issue #6), PR #14 |
+| 6 | [@fadymelad-12](https://github.com/fadymelad-12) | ML Engineer / Visualization | Data visualization & insights (Issue #5), PR #15 |
+| 7 | [@mandoghazal](https://github.com/mandoghazal) | ML Engineer | PySpark & Pandas Baselines (Issue #7), PR #16 |
+| 8 | [@ezz-eldin-emad](https://github.com/ezz-eldin-emad) | Performance Engineer | Performance Evaluation & Scalability Testing (Issue #8), PR #17 |
+| 9 | [@Adel-Maher](https://github.com/Adel-Maher) | ML Engineer | Advanced Analytics — MLlib Random Forest model (Issue #9), PR #18 |
 
-*Additional team members will be added as roles are filled. See Section 6 for the full list of team roles.*
+**Team as a group:** `@Youssef-amr-TheSoloDev`, `@Fadynaaim15`, `@Abdulluh11235`, `@ZeeeeCS`, `@Abdallah-M-Rashad`, `@fadymelad-12`, `@mandoghazal`, `@ezz-eldin-emad`, `@Adel-Maher`
 
 
 
