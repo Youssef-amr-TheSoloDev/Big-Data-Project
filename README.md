@@ -1,4 +1,4 @@
-﻿# 🏦 Big Data Analytics — Credit Card Fraud Detection
+﻿# Big Data Analytics — Credit Card Fraud Detection
 
 End-to-end big data pipeline with **Apache Spark** and **Apache Hadoop** for detecting fraudulent credit card transactions.
 
@@ -8,14 +8,17 @@ End-to-end big data pipeline with **Apache Spark** and **Apache Hadoop** for det
 
 ## Table of Contents
 
-- [Overview](#overview)
-- [Folder Structure](#folder-structure)
-- [Tech Stack](#tech-stack)
-- [Quick Start](#quick-start)
-- [Pipeline](#pipeline)
-- [Team & Contributors](#team--contributors)
-- [Deliverables](#deliverables)
-- [License](#license)
+- [Big Data Analytics — Credit Card Fraud Detection](#big-data-analytics--credit-card-fraud-detection)
+  - [Table of Contents](#table-of-contents)
+  - [Overview](#overview)
+  - [Tech Stack](#tech-stack)
+  - [Quick Start](#quick-start)
+  - [Pipeline](#pipeline)
+  - [Team \& Contributors](#team--contributors)
+  - [Folder Structure](#folder-structure)
+  - [Deliverables](#deliverables)
+  - [License](#license)
+  - [License](#license-1)
 
 ---
 
