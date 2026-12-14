@@ -33,4 +33,5 @@ Thumbs.db
 # Spark / Hadoop local
 spark-warehouse/
 metastore_db/
-*.derbydb
+*.derbydbnotebooks/pyspark/logs/ 
+notebooks/pyspark/logs/

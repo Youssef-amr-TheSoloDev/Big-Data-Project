@@ -1,0 +1,15 @@
+Rows: 1296675
+Train counts: {0.0: 1031492, 1.0: 5921}, fraud weight: 174.2
+areaUnderPR: 0.8614
+areaUnderROC: 0.9971
+Confusion matrix: TP=1493 FP=3481 FN=92 TN=254196
+Precision=0.3002 Recall=0.9420 F1=0.4553 Accuracy=0.9862
+amt: 0.5676
+hour: 0.2208
+category_idx: 0.1670
+age: 0.0191
+city_pop: 0.0103
+gender_idx: 0.0066
+distance_km: 0.0048
+day_of_week: 0.0038
+Model and predictions saved
