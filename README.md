@@ -9,6 +9,7 @@ End-to-end big data pipeline with **Apache Spark** and **Apache Hadoop** for det
 ## Table of Contents
 
 - [Overview](#overview)
+- [Folder Structure](#folder-structure)
 - [Tech Stack](#tech-stack)
 - [Quick Start](#quick-start)
 - [Pipeline](#pipeline)
@@ -21,6 +22,7 @@ End-to-end big data pipeline with **Apache Spark** and **Apache Hadoop** for det
 ## Overview
 
 - **Dataset:** Credit Card Transactions Dataset (Kaggle) — 1,296,675 records, ~338 MB
+- **Note:** The raw CSV file (~337.74 MB) is too large to commit to Git and is excluded via `.gitignore`. Download it from the Kaggle link in Issue #1 report (`docs/DATASET_METADATA.md`), then place it at `data/raw/credit_card_transactions.csv`.
 - **Goal:** Detect fraudulent transactions using PySpark, Hadoop Streaming, and MLlib
 - **Output:** Executed notebooks, logs, visualizations, and a 10–14 page PDF report
 
