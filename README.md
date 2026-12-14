@@ -84,7 +84,64 @@ pip install -r requirements.txt
 
 ---
 
+## Folder Structure
+
+```text
+big-data-project/
+├── data/
+│   ├── raw/                 # Original dataset (credit_card_transactions.csv ≥ 500k records / 200 MB)
+│   ├── processed/           # Cleaned & transformed data
+│   │   ├── credit_card_transactions_cleaned.parquet
+│   │   ├── issue_09_model/    # Trained MLlib PipelineModel + stages
+│   │   └── issue_09_predictions.parquet  # Model predictions
+│   └── external/            # Third-party reference data (optional)
+├── hadoop/
+│   ├── mapper/              # Hadoop Streaming mapper.py
+│   ├── reducer/             # Hadoop Streaming reducer.py
+│   ├── combiner/            # Hadoop Streaming combiner.py
+│   └── scripts/             # Shell scripts (start_local_hadoop.sh, run_streaming_job.sh, stop_local_hadoop.sh)
+├── notebooks/
+│   ├── pyspark/             # 6 PySpark notebooks (01–06)
+│   ├── hadoop_streaming/    # Notebooks orchestrating Hadoop jobs
+│   └── outputs/             # Executed notebooks with preserved cell outputs
+├── src/
+│   ├── pyspark/             # Reusable PySpark Python modules
+│   ├── utils/               # Helper functions (logging, HDFS utils, Spark session factory)
+│   └── config/              # Configuration files
+├── docs/
+│   ├── report/              # Final 10–14 page PDF report
+│   ├── diagrams/            # Architecture and pipeline diagrams
+│   ├── INSIGHTS.md          # Analytical insights (Issue #5)
+│   ├── DATASET_METADATA.md  # Dataset source, schema, and metadata (Issue #1)
+│   ├── EDA_STATISTICAL_SUMMARY.md  # EDA statistical summary (Issue #4)
+│   ├── PERFORMANCE_SCALABILITY.md  # Comparison table + written analysis (Issue #8)
+│   ├── ISSUE_06_HADOOP_MAPREDUCE.md  # Output schema (Issue #6)
+│   └── ISSUE_07_BASELINES.md  # Baseline methodology (Issue #7)
+├── logs/
+│   ├── terminal/            # Captured terminal execution logs
+│   └── spark/               # Spark application logs
+├── tests/                   # Unit and integration tests
+├── scripts/                 # Automation scripts (make_performance_subsets.py, parse_hadoop_benchmark.py)
+└── config/                  # Environment and cluster configuration
+```
+
+---
+
 ## Deliverables
+
+- Executed Jupyter notebooks with preserved outputs
+- Terminal & Spark execution logs
+- `requirements.txt` at repository root
+- Final PDF report (10–14 pages) in `docs/report/`
+- Single compressed `.zip` with all reproducible artifacts
+
+Every Spark session must end with `spark.stop()`.
+
+---
+
+## License
+
+MIT License. Prepared by the Big Data Analytics Project Team — December 14, 2026.
 
 - Executed Jupyter notebooks with preserved outputs
 - Terminal & Spark execution logs
