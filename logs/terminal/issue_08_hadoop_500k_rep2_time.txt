@@ -1,0 +1,23 @@
+	Command being timed: "env LOCAL_INPUT=/run/host/data/Data/University/Semesters/07/big-data-analysis/project/bigdata-project/data/raw/credit_card_transactions_500k.csv HDFS_INPUT=/user/ezz-eldin/bigdata-project/raw/issue08/500k/credit_card_transactions_500k.csv HDFS_OUTPUT=/user/ezz-eldin/bigdata-project/output/issue08/500k_rep2_1797252020-40539 LOCAL_OUTPUT=/data/Data/University/Semesters/07/big-data-analysis/project/distrobox/sandbox/issue08-hadoop-outputs/500k_rep2_1797252020-40539.tsv LOG_FILE=/run/host/data/Data/University/Semesters/07/big-data-analysis/project/bigdata-project/logs/terminal/issue_08_hadoop_500k_rep2.txt bash hadoop/scripts/run_streaming_job.sh"
+	User time (seconds): 34.74
+	System time (seconds): 1.76
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:34.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 209224
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 283354
+	Voluntary context switches: 15726
+	Involuntary context switches: 5072
+	Swaps: 0
+	File system inputs: 416
+	File system outputs: 200
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

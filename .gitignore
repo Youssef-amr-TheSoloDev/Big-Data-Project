@@ -24,6 +24,7 @@ logs/*.log
 logs/**/*.log
 !logs/spark/issue_03_data_cleaning.log
 !logs/spark/issue_04_eda.log
+!logs/spark/issue_08_performance_scalability.log
 
 # OS
 .DS_Store
@@ -32,4 +33,5 @@ Thumbs.db
 # Spark / Hadoop local
 spark-warehouse/
 metastore_db/
-*.derbydb
+*.derbydbnotebooks/pyspark/logs/ 
+notebooks/pyspark/logs/

@@ -1,0 +1,12 @@
+2026-12-14 14:49:57,271 INFO Notebook started; root=/run/host/data/Data/University/Semesters/07/big-data-analysis/project/bigdata-project
+2026-12-14 14:50:02,270 INFO Spark session started; startup_s=4.99
+2026-12-14 14:50:11,978 INFO 100k rep1 wall_s=0.458
+2026-12-14 14:50:12,383 INFO 100k rep2 wall_s=0.405
+2026-12-14 14:50:12,728 INFO 100k rep3 wall_s=0.344
+2026-12-14 14:50:14,373 INFO 500k rep1 wall_s=0.750
+2026-12-14 14:50:15,018 INFO 500k rep2 wall_s=0.645
+2026-12-14 14:50:15,698 INFO 500k rep3 wall_s=0.680
+2026-12-14 14:50:18,150 INFO full rep1 wall_s=1.230
+2026-12-14 14:50:19,262 INFO full rep2 wall_s=1.111
+2026-12-14 14:50:20,375 INFO full rep3 wall_s=1.114
+2026-12-14 14:50:30,928 INFO Spark session stopped

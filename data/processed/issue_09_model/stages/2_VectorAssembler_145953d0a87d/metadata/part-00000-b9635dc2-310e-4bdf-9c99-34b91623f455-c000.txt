@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1797255618670,"sparkVersion":"4.0.5","uid":"VectorAssembler_145953d0a87d","paramMap":{"outputCol":"features","inputCols":["category_idx","gender_idx","amt","city_pop","hour","day_of_week","age","distance_km"]},"defaultParamMap":{"handleInvalid":"error","outputCol":"VectorAssembler_145953d0a87d__output"}}
