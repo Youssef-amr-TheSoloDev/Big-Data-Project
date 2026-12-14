@@ -77,6 +77,7 @@ pip install -r requirements.txt
 | 7 | [@mandoghazal](https://github.com/mandoghazal) | ML Engineer | PySpark & Pandas Baselines (Issue #7), PR #16 |
 | 8 | [@ezz-eldin-emad](https://github.com/ezz-eldin-emad) | Performance Engineer | Performance & Scalability Testing (Issue #8), PR #17 |
 | 9 | [@Adel-Maher](https://github.com/Adel-Maher) | ML Engineer | Advanced Analytics — MLlib Random Forest (Issue #9), PR #18 |
+| 10 | [@TLMostafa1650](https://github.com/TLMostafa1650) | Report Writer | Final PDF report compilation |
 
 **Team as a group:**  
 `@Youssef-amr-TheSoloDev` `@Fadynaaim15` `@Abdulluh11235` `@ZeeeeCS` `@Abdallah-M-Rashad` `@fadymelad-12` `@mandoghazal` `@ezz-eldin-emad` `@Adel-Maher` `@TLMostafa1650`
