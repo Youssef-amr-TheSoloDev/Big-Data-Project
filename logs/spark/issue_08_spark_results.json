@@ -1,0 +1,197 @@
+{
+  "session_startup_s_excluded": 4.9913,
+  "spark_records": [
+    {
+      "engine": "pyspark_dataframe",
+      "size_label": "100k",
+      "input_rows": 100000,
+      "partitions": 7,
+      "rep": 1,
+      "wall_s": 0.458,
+      "driver_cpu_s": 0.0071,
+      "totals": {
+        "transaction_count": 100000,
+        "fraud_count": 604,
+        "total_amount": 7003295.68
+      }
+    },
+    {
+      "engine": "pyspark_dataframe",
+      "size_label": "100k",
+      "input_rows": 100000,
+      "partitions": 7,
+      "rep": 2,
+      "wall_s": 0.4045,
+      "driver_cpu_s": 0.0115,
+      "totals": {
+        "transaction_count": 100000,
+        "fraud_count": 604,
+        "total_amount": 7003295.68
+      }
+    },
+    {
+      "engine": "pyspark_dataframe",
+      "size_label": "100k",
+      "input_rows": 100000,
+      "partitions": 7,
+      "rep": 3,
+      "wall_s": 0.3442,
+      "driver_cpu_s": 0.007,
+      "totals": {
+        "transaction_count": 100000,
+        "fraud_count": 604,
+        "total_amount": 7003295.68
+      }
+    },
+    {
+      "engine": "pyspark_dataframe",
+      "size_label": "500k",
+      "input_rows": 500000,
+      "partitions": 8,
+      "rep": 1,
+      "wall_s": 0.7502,
+      "driver_cpu_s": 0.0065,
+      "totals": {
+        "transaction_count": 500000,
+        "fraud_count": 2873,
+        "total_amount": 35277238.62
+      }
+    },
+    {
+      "engine": "pyspark_dataframe",
+      "size_label": "500k",
+      "input_rows": 500000,
+      "partitions": 8,
+      "rep": 2,
+      "wall_s": 0.6452,
+      "driver_cpu_s": 0.0076,
+      "totals": {
+        "transaction_count": 500000,
+        "fraud_count": 2873,
+        "total_amount": 35277238.62
+      }
+    },
+    {
+      "engine": "pyspark_dataframe",
+      "size_label": "500k",
+      "input_rows": 500000,
+      "partitions": 8,
+      "rep": 3,
+      "wall_s": 0.6795,
+      "driver_cpu_s": 0.0136,
+      "totals": {
+        "transaction_count": 500000,
+        "fraud_count": 2873,
+        "total_amount": 35277238.62
+      }
+    },
+    {
+      "engine": "pyspark_dataframe",
+      "size_label": "full",
+      "input_rows": 1296675,
+      "partitions": 8,
+      "rep": 1,
+      "wall_s": 1.2296,
+      "driver_cpu_s": 0.0089,
+      "totals": {
+        "transaction_count": 1296675,
+        "fraud_count": 7506,
+        "total_amount": 91222428.9
+      }
+    },
+    {
+      "engine": "pyspark_dataframe",
+      "size_label": "full",
+      "input_rows": 1296675,
+      "partitions": 8,
+      "rep": 2,
+      "wall_s": 1.111,
+      "driver_cpu_s": 0.0094,
+      "totals": {
+        "transaction_count": 1296675,
+        "fraud_count": 7506,
+        "total_amount": 91222428.9
+      }
+    },
+    {
+      "engine": "pyspark_dataframe",
+      "size_label": "full",
+      "input_rows": 1296675,
+      "partitions": 8,
+      "rep": 3,
+      "wall_s": 1.1135,
+      "driver_cpu_s": 0.0112,
+      "totals": {
+        "transaction_count": 1296675,
+        "fraud_count": 7506,
+        "total_amount": 91222428.9
+      }
+    }
+  ],
+  "spark_summary": [
+    {
+      "size_label": "100k",
+      "input_rows": 100000,
+      "median_wall_s": 0.4045,
+      "min_wall_s": 0.3442,
+      "max_wall_s": 0.458,
+      "driver_cpu_s": 0.0071
+    },
+    {
+      "size_label": "500k",
+      "input_rows": 500000,
+      "median_wall_s": 0.6795,
+      "min_wall_s": 0.6452,
+      "max_wall_s": 0.7502,
+      "driver_cpu_s": 0.0076
+    },
+    {
+      "size_label": "full",
+      "input_rows": 1296675,
+      "median_wall_s": 1.1135,
+      "min_wall_s": 1.111,
+      "max_wall_s": 1.2296,
+      "driver_cpu_s": 0.0094
+    }
+  ],
+  "partition_sensitivity": [
+    {
+      "shuffle_partitions": 8,
+      "median_wall_s": 1.0086
+    },
+    {
+      "shuffle_partitions": 32,
+      "median_wall_s": 1.0187
+    },
+    {
+      "shuffle_partitions": 200,
+      "median_wall_s": 1.0257
+    }
+  ],
+  "hadoop_summary": [
+    {
+      "size_label": "100k",
+      "input_rows": 100000,
+      "median_wall_s": 38.43,
+      "min_wall_s": 37.41,
+      "max_wall_s": 41.28,
+      "reps": 3
+    },
+    {
+      "size_label": "500k",
+      "input_rows": 500000,
+      "median_wall_s": 34.79,
+      "min_wall_s": 31.91,
+      "max_wall_s": 40.33,
+      "reps": 3
+    },
+    {
+      "size_label": "full",
+      "input_rows": 1296675,
+      "median_wall_s": 38.76,
+      "min_wall_s": 36.15,
+      "max_wall_s": 39.86,
+      "reps": 3
+    }
+  ]
+}
